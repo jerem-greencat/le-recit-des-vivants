@@ -275,7 +275,8 @@
 		<pos x="655.948" z="1965.813" a="0" y="17.867" group="HeliCrash_95"/>
     </event>
 	<event name="StaticSantaCrash">
-		<zone smin="1" smax="1" dmin="1" dmax="1" r="45" />
+		<!-- Noël : 10 à 16 zombies Père Noël par crash (avant smin 1 smax 1 dmin 1 dmax 1) -->
+		<zone smin="4" smax="6" dmin="6" dmax="10" r="45" />
            <!-- SafeZone Zelenogorsk: <pos x="2593.47" z="5094.11" a="0" y="201.66"/> -->
            <pos x="2020.90" z="9813.24" a="0" y="238.0"/>
            <pos x="12324.93" z="4544.31" a="0" y="253.91"/>
@@ -311,7 +312,7 @@
 		<pos x="13933.42" z="13228.44" a="0.0" />
 		<pos x="12022.64" z="9082.89" a="0.0" />
 		<pos x="10468.54" z="2373.16" a="0.0" />
-		<pos x="2725.48" z="5288.75" a="0.0" />
+		<!-- SafeZone Zelenogorsk: <pos x="2725.48" z="5288.75" a="0.0" /> -->
 	</event>
     <event name="StaticBonfire">
 		<zone smin="3" smax="5" dmin="3" dmax="5" r="55" />

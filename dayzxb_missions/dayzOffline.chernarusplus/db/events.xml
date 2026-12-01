@@ -669,8 +669,8 @@
         </children>
     </event>
     <event name="InfectedSanta">
-        <nominal>50</nominal>
-        <min>25</min>
+        <nominal>150</nominal> <!-- Noël (tools/fete.sh) : 50 -->
+        <min>75</min> <!-- Noël (tools/fete.sh) : 25 -->
         <max>500</max>
         <lifetime>3</lifetime>
         <restock>0</restock>
@@ -680,7 +680,7 @@
         <flags deletable="0" init_random="0" remove_damaged="1"/>
         <position>player</position>
         <limit>custom</limit>
-        <active>0</active>
+        <active>1</active> <!-- Noël (tools/fete.sh) : 0 -->
         <children>
             <child lootmax="5" lootmin="0" max="0" min="100" type="ZmbM_Santa"/>
         </children>
@@ -872,7 +872,7 @@
         </children>
     </event>
     <event name="StaticChristmasTree">
-        <nominal>13</nominal>
+        <nominal>12</nominal> <!-- Noël (tools/fete.sh) : 13 -->
         <min>0</min>
         <max>0</max>
         <lifetime>43200</lifetime>
@@ -883,9 +883,9 @@
         <flags deletable="0" init_random="0" remove_damaged="1"/>
         <position>uniform</position>
         <limit>child</limit>
-        <active>0</active>
+        <active>1</active> <!-- Noël (tools/fete.sh) : 0 -->
         <children>
-            <child lootmax="15" lootmin="10" max="13" min="13" type="ChristmasTree"/>
+            <child lootmax="15" lootmin="10" max="12" min="12" type="ChristmasTree"/> <!-- Noël (tools/fete.sh) : 13 (la position de Zelenogorsk est commentée) -->
         </children>
     </event>
     <event name="StaticContaminatedArea">
@@ -1034,7 +1034,7 @@
         <children/>
     </event>
     <event name="StaticSantaCrash">
-        <nominal>3</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 3 -->
         <min>0</min>
         <max>0</max>
         <lifetime>2100</lifetime>
@@ -1046,9 +1046,9 @@
         <flags deletable="1" init_random="0" remove_damaged="0"/>
         <position>fixed</position>
         <limit>child</limit>
-        <active>0</active>
+        <active>1</active> <!-- Noël (tools/fete.sh) : 0 -->
         <children>
-            <child lootmax="15" lootmin="10" max="3" min="1" type="Wreck_SantasSleigh"/>
+            <child lootmax="15" lootmin="10" max="6" min="3" type="Wreck_SantasSleigh"/> <!-- Noël (tools/fete.sh) : max 3, min 1 -->
         </children>
     </event>
     <event name="StaticTrain">

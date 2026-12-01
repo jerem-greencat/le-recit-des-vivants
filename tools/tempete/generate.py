@@ -12,13 +12,16 @@ Règles :
 - jamais sur un pont, dans un bâtiment ou sur les gros objets de nos mappings ;
 - les troncs suivent la pente : roulis = -pente le long du tronc (axe x du modèle), comme les murs posés
   en pente dans zeleno_enceinte.json ; tangage = pente en travers (positif = avant relevé) ;
-- hauteur de pose : celle des mêmes arbres couchés placés par Bohemia sur la carte (médiane).
+- hauteur de pose : celle des mêmes arbres couchés placés par Bohemia sur la carte (médiane) ;
+- l'essence suit la forêt autour (arbres de la carte à moins de TREE_RADIUS m) : pins ou épicéas couchés
+  en forêt de conifères, hêtres sinon.
 """
 import json
 import math
 import os
 import random
 import statistics
+import struct
 import sys
 from collections import defaultdict
 
@@ -37,11 +40,44 @@ MAX_GAP = 0.6             # écart maximal entre le tronc et le terrain (m)
 MAX_TILT = 20             # pente maximale sous le tronc (degrés)
 NO_CROSSING = ["zeleno_enceinte.json"]   # mappings dont l'emprise ne doit pas avoir de route coupée
 
-# Seul le hêtre couché existe en classe d'objet (StaticObj_*), synchronisée avec les joueurs. Les autres
-# arbres couchés n'existent qu'en modèle (chemin DZ\\plants\\...) : l'Object Spawner les crée alors en objets
-# locaux au serveur (createLocal), invisibles pour les joueurs (constaté en jeu le 24/10/2026).
-LONG_TREES = ["StaticObj_d_FagusSylvatica_fallen"]   # arbre entier, 19 m : coupe toutes les routes
-SIDE_TREES = LONG_TREES + ["StaticObj_d_FagusSylvatica_fallenb"]   # + tronçon de 4,4 m pour les bas-côtés
+# Depuis DayZ 1.30 Update 4 (novembre 2026), l'Object Spawner crée les modèles DZ\\plants\\... pour tous les
+# joueurs (avant : objets locaux au serveur, invisibles). Le hêtre existe aussi en classe d'objet ; pins et épicéas
+# couchés ne sont que des modèles. Un modèle se pose par l'origine d'origine du modèle (avant recentrage) : on
+# calcule la pose recentrée comme pour une classe, puis on retire le centre de la boîte (en-tête ODOL) tourné.
+P = "DZ\\plants\\tree\\"
+FAMILIES = {
+	# famille : (arbres entiers qui peuvent couper une route, arbres pour les bas-côtés)
+	"hetre": (["StaticObj_d_FagusSylvatica_fallen"],
+			  ["StaticObj_d_FagusSylvatica_fallen", "StaticObj_d_FagusSylvatica_fallenb"]),
+	"epicea": ([P + "d_piceaabies_fallen.p3d"],
+			   [P + "d_piceaabies_fallen.p3d", P + "d_piceaabies_fallenb.p3d", P + "d_piceaabies_fallenc.p3d"]),
+	"pin": ([],
+			[P + "d_PinusSylvestris_fallen.p3d", P + "d_PinusSylvestris_fallenb.p3d", P + "d_PinusSylvestris_fallenc.p3d"]),
+}
+CONIFERS = {"pin": ("t_pinus", "b_pinus"), "epicea": ("t_picea", "b_picea", "t_larix")}
+
+
+def model_centre(path):
+	"""Centre de la boîte englobante du modèle (triplet de l'en-tête ODOL après les deux copies de la boîte)."""
+	b = gamedata.pbo_read(path.lstrip("\\"), 3000)
+	fl = struct.unpack_from("<%df" % ((len(b) - 12) // 4), b, 12)
+	for i in range(len(fl) - 15):
+		g = fl[i:i + 6]
+		if g == fl[i + 6:i + 12] and all(g[k] <= g[k + 3] for k in range(3)) and g[3] - g[0] > 0.01:
+			return fl[i + 12:i + 15]
+	return (0.0, 0.0, 0.0)
+
+
+def rotate(ypr, v):
+	"""Matrice de l'Object Spawner : Ry(lacet) . Rx(-tangage) . Rz(-roulis)."""
+	y, p, r = (math.radians(a) for a in ypr)
+	x0, y0, z0 = v
+	c, s = math.cos(-r), math.sin(-r)
+	x0, y0 = c * x0 - s * y0, s * x0 + c * y0
+	c, s = math.cos(-p), math.sin(-p)
+	y0, z0 = c * y0 - s * z0, s * y0 + c * z0
+	c, s = math.cos(y), math.sin(y)
+	return (c * x0 + s * z0, y0, -s * x0 + c * z0)
 
 
 def road_kind(path):
@@ -88,7 +124,9 @@ def main():
 	for path, xa, za, pos in objects:
 		if "\\d_" in path and "fallen" in path:
 			offsets[path.lower()].append(pos[1] - gamedata.height(pos[0], pos[2]))
-	models = {c: gamedata.class_model(c).lstrip("\\") for c in SIDE_TREES}
+	all_models = sorted({m for longs, sides in FAMILIES.values() for m in longs + sides})
+	models = {c: (c if "\\" in c else gamedata.class_model(c)).lstrip("\\") for c in all_models}
+	centre = {c: model_centre(m) if "\\" in c else (0.0, 0.0, 0.0) for c, m in models.items()}
 	lift = {c: statistics.median(offsets[m.lower()]) if offsets[m.lower()] else -gamedata.model_bbox(m)[0][1] * 0.5
 			for c, m in models.items()}
 	length = {c: gamedata.model_bbox(m)[1][0] for c, m in models.items()}   # demi-longueur (axe x)
@@ -98,8 +136,8 @@ def main():
 	roads = []
 	for path, xa, za, pos in objects:
 		p = path.lower()
-		if p.startswith("dz\\plants\\tree\\t_"):
-			trees.add(pos[0], pos[2], 1)
+		if p.startswith("dz\\plants\\tree\\"):
+			trees.add(pos[0], pos[2], p.rsplit("\\", 1)[-1])
 		elif neige.is_building(path) or "\\bridges\\" in p:
 			box = gamedata.model_bbox(path)
 			if box:
@@ -118,7 +156,15 @@ def main():
 		no_cross.append((min(p[0] for p in pts), min(p[2] for p in pts), max(p[0] for p in pts), max(p[2] for p in pts)))
 
 	def wooded(x, z):
-		return sum(1 for _ in trees.near(x, z, TREE_RADIUS)) >= MIN_TREES
+		return sum(1 for t in trees.near(x, z, TREE_RADIUS) if t.startswith("t_")) >= MIN_TREES
+
+	def family(x, z):
+		"""Essence dominante des arbres de la carte autour du point."""
+		count = defaultdict(int)
+		for t in trees.near(x, z, TREE_RADIUS):
+			fam = next((f for f, pre in CONIFERS.items() if t.startswith(pre)), "hetre")
+			count[fam] += 1
+		return max(count, key=count.get) if count else "hetre"
 
 	def blocked(x, z, half_len, xaxis):
 		"""Le tronc (segment) passe-t-il dans un obstacle ?"""
@@ -140,9 +186,11 @@ def main():
 		roll, pitch = -math.degrees(math.atan(sx)), math.degrees(math.atan(sz))
 		if gap > MAX_GAP or abs(roll) > MAX_TILT or abs(pitch) > MAX_TILT or blocked(x, z, h, xa):
 			return None
+		ypr = (yaw, pitch, roll)
+		c = rotate(ypr, centre[model])
 		return {
 			"name": model,
-			"pos": [round(x, 3), round(y0 + lift[model], 3), round(z, 3)],
+			"pos": [round(x - c[0], 3), round(y0 + lift[model] - c[1], 3), round(z - c[2], 3)],
 			"ypr": [round(yaw, 1), round(pitch, 2), round(roll, 2)],
 			"scale": 1.0,
 			"enableCEPersistency": 0,
@@ -155,9 +203,10 @@ def main():
 		if not wooded(x, z):
 			continue
 		# 1. arbre en travers de la route
+		long_trees, side_trees = FAMILIES[family(x, z)]
 		if (all(math.hypot(x - cx, z - cz) >= CROSS_SPACING for cx, cz in crossings)
 				and not any(x0 <= x <= x1 and z0 <= z <= z1 for x0, z0, x1, z1 in no_cross)):
-			models = [m for m in LONG_TREES if 2 * length[m] >= 2 * half_width + 3]
+			models = [m for m in long_trees if 2 * length[m] >= 2 * half_width + 3]
 			if models:
 				model = rnd.choice(models)
 				# tronc à peu près perpendiculaire à la route, décalé pour dépasser plus d'un côté
@@ -174,7 +223,7 @@ def main():
 		# 2. arbre couché au bord de la route, parallèle à elle
 		if any(math.hypot(x - sx_, z - sz_) < ROADSIDE_SPACING for sx_, sz_ in sides.near(x, z, ROADSIDE_SPACING)):
 			continue
-		model = rnd.choice(SIDE_TREES)
+		model = rnd.choice(side_trees)
 		side = rnd.choice((-1, 1))
 		dist = half_width + 2 + rnd.uniform(0, 4)
 		px, pz = x + side * dist * xa[0], z + side * dist * xa[1]

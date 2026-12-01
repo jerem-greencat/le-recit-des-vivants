@@ -4993,22 +4993,6 @@
             "customString": ""
         },
         {
-            "name": "GardenPlotGreenhouse",
-            "pos": [
-                2770.4683,
-                213.0991,
-                5152.4363
-            ],
-            "ypr": [
-                129.1,
-                -2.0,
-                1.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
             "name": "CannabisSeedsPack",
             "pos": [
                 2777.0699,
@@ -5021,6 +5005,22 @@
                 0.0
             ],
             "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Misc_Greenhouse",
+            "pos": [
+                2770.6584,
+                214.1259,
+                5152.1296
+            ],
+            "ypr": [
+                -50.9,
+                2.0,
+                -1.0
+            ],
+            "scale": 0.9,
             "enableCEPersistency": 0,
             "customString": ""
         }

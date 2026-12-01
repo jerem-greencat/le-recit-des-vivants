@@ -1,0 +1,424 @@
+<!-- Noël actif : blocs remplacés dans db/types.xml par tools/fete.sh -->
+    <type name="GiftBox_Small_1">
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Medium_1">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Large_1">
+        <nominal>3</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Small_2">
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Medium_2">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Large_2">
+        <nominal>3</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Small_3">
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Medium_3">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Large_3">
+        <nominal>3</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Small_4">
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Medium_4">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="GiftBox_Large_4">
+        <nominal>3</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>7200</lifetime>
+        <restock>0</restock>
+        <min>1</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="containers"/>
+        <tag name="floor"/>
+        <tag name="shelves"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="Candycane_Green">
+        <nominal>15</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>8</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>100</quantmin>
+        <quantmax>100</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="Candycane_Red">
+        <nominal>15</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>8</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>100</quantmin>
+        <quantmax>100</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <usage name="Village"/>
+        <usage name="Hunting"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="Candycane_RedGreen">
+        <nominal>15</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>8</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>100</quantmin>
+        <quantmax>100</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="Candycane_Yellow">
+        <nominal>15</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>8</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>100</quantmin>
+        <quantmax>100</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="food"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="ChristmasHeadband_Antlers">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="ChristmasHeadband_Gingerbread">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="ChristmasHeadband_Trees">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="EyeMask_Christmas">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="MorozkoHat">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="Sweater_ChristmasBlue">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="Sweater_ChristmasGreen">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="Sweater_ChristmasRed">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="WoolGloves_ChristmasBlue">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="WoolGloves_ChristmasRed">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="WoolGlovesFingerless_ChristmasBlue">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="WoolGlovesFingerless_ChristmasRed">
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <usage name="SeasonalEvent"/>
+    </type>
+    <type name="SantasHat">
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <tag name="shelves"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+        <value name="Tier3"/>
+        <value name="Tier4"/>
+    </type>
+    <type name="SantasBeard">
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
+        <lifetime>14400</lifetime>
+        <restock>0</restock>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+        <category name="clothes"/>
+        <tag name="shelves"/>
+        <usage name="Town"/>
+        <usage name="Village"/>
+        <usage name="SeasonalEvent"/>
+    </type>

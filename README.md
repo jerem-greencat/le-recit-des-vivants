@@ -135,22 +135,22 @@ les gérer à la main (voir la section Météo). De même pour les mappings de f
 | `custom/zeleno_gunshop.json` | Armurerie de Zelenogorsk : boîtes de munitions de tous calibres et tableaux d'affichage |
 | `custom/zeleno_epicerie.json` | Zone RP de l'épicier dans le supermarché à l'ouest de la fontaine de Zelenogorsk (`Land_City_Store_WithStairs`) : nourriture, boissons et matériel de cuisine (Chernarus, Livonia, Sakhal, Badlands, sans fruits ni légumes) sur les rayons, viande et poisson dans les congélateurs, papier et stylos sur les caisses, stock et cartons dans la réserve |
 | `custom/zeleno_reporter.json` | Maison du journaliste à l'est de Zelenogorsk (`Land_House_2B04`) : bureau radio (radio de base, talkie-walkie, mégaphone), gilet presse, jumelles, bibliothèque, papier |
-| `custom/zeleno_ghetto.json` | Cité derrière l'hôpital de Zelenogorsk : route en dalles de béton qui relie les deux impasses, tour et barre d'immeubles, box, check-point et QG du gang, squat dans un bus, aire de jeux abandonnée, graffitis, épaves et feux. Sur le toit de la barre (immeuble sud) : la cabane d'un ermite façon *Ghost Dog*, son autel, ses livres et sa volière de poulets voyageurs ; juste en dessous, au dernier étage, deux appartements de dealers (une plantation de cannabis sous lampes avec un potager de serre de 9 emplacements où l'on sème, arrose et récolte, et un sachet de graines de cannabis sur la table, qui revient à chaque redémarrage ; un point de vente) ; en bas, près des manèges, la camionnette de glaces de son ami Raymond |
+| `custom/zeleno_ghetto.json` | Cité derrière l'hôpital de Zelenogorsk : route en dalles de béton qui relie les deux impasses, tour et barre d'immeubles, box, check-point et QG du gang, squat dans un bus, aire de jeux abandonnée, graffitis, épaves et feux. Sur le toit de la barre (immeuble sud) : la cabane d'un ermite façon *Ghost Dog*, son autel, ses livres et sa volière de poulets voyageurs ; juste en dessous, au dernier étage, deux appartements de dealers (une plantation de cannabis sous lampes : une petite serre (`Land_Misc_Greenhouse` réduite à 0,9 pour passer sous le plafond) où l'on creuse le potager à la pelle (9 emplacements, pas quand le sol est gelé) pour semer, arroser et récolter, et un sachet de graines de cannabis sur la table, qui revient à chaque redémarrage ; un point de vente) ; en bas, près des manèges, la camionnette de glaces de son ami Raymond |
 | `custom/zeleno_market_place.json` | Place du marché de Zelenogorsk (place pavée au sud-est de la gare routière), pour le marché hebdomadaire : halles, boucherie, poissonnerie, rangée de stands, brocante, buvette, cabane du placier. Une boucle de voies reste libre pour les véhicules, et 6 emplacements de 8 × 9 m (coins marqués par des cônes) sont laissés aux tentes des joueurs |
 | `custom/zeleno_squat_sdf.json` | Deux squats de SDF dans le centre de Zelenogorsk. « Le vieux du kiosque » : appentis bâché contre le kiosque à journaux fermé, lit sur palettes, niche de chien sous le hêtre, bidon à feu. « La cabane de la fontaine » : cabane en tôle dans le recoin entre deux immeubles, à côté de la fontaine (lit, table de camping et théière, linge qui sèche, seaux de lessive, canapé autour du bidon à feu) |
 | `custom/zeleno_theatre.json` | Théâtre-tribunal de Zelenogorsk, dans le champ en pente au nord de la maison du journaliste : théâtre antique adossé à la colline qui sert aux spectacles comme aux procès. Gradins en arc de cercle (12 rangs) avec promenoir, parapet, statue et lampadaires en haut ; orchestre avec tapis rouge, barre des témoins, tables de l'accusation et de la défense, box des accusés à barreaux, bancs du jury et piano ; scène surélevée avec l'estrade des juges (balance, *Crime et Châtiment*, drapeaux), le bureau du greffier, un mur de scène à deux portes et des rideaux ; coulisses derrière (chambre du conseil, loge des comédiens, cage du dépôt). Entrées par les deux escaliers latéraux, affiches et tableau des audiences sur le chemin depuis l'ouest |
 | `custom/zeleno_global.json` | Ambiance post-apo dans toute la ville safe : feux cachés sous des poubelles, gravats et pneus, quelques épaves en feu, fosse commune. Fait à la main (plus de générateur) |
 | `custom/shop_admin.json` | Shop admin à l'aérodrome de Krasnostav : stock d'objets (matériaux de construction, conteneurs, munitions, explosifs…) |
 | `custom/vybor_shop_bm.json` | Black market à l'est de Vybor : conteneurs et caisses, objets du loot restreint (armes lourdes, explosifs, munitions 40 mm et RPG, casques, ghillies, vision nocturne), cigarettes, cannabis, matériel, le seul bob orange accessible aux joueurs |
-| `custom/novaya_overgrown.json` | Novaya Petrovka envahie par la végétation : souches, herbes et buissons, arbres couchés, barricades, épaves (véhicules civils et militaires, hélico crashé). Camp de gitans (tabor) dans un terrain vague clos : caravanes autour du feu, tente commune, charrette, poulailler, étal de tapis |
-| `custom/tishina_barrage_overgrown.json` | Barrage de Tishina : base fermée (murs, palissades en tôle, portails), atelier (étaux, établis, étagères), tuyaux, végétation |
+| `custom/novaya_overgrown.json` | Novaya Petrovka envahie par la végétation : arbres fruitiers, noyers, hêtres et bouleaux poussés dans les rues et les cours, buissons, fougères, herbes, arbres couchés, rochers, barricades, épaves (véhicules civils et militaires, hélico crashé). Camp de gitans (tabor) dans un terrain vague clos : caravanes autour du feu, tente commune, charrette, poulailler, étal de tapis. À l'est du village, le long de la route, un jardin perché sur un rocher (clôture, pompe, réverbères, bancs, lierre, fleurs, marches) |
+| `custom/tishina_barrage_overgrown.json` | Barrage de Tishina : base fermée (murs, palissades en tôle, portails), atelier (étaux, établis, étagères), tuyaux, végétation (arbres, buissons, chardons, lierre sur les murs et les tuyaux) |
 | `custom/prison_bridge.json` | Pont de pierre vers l'île de la prison |
 | `custom/devils_castle_secte.json` | Base de la secte au château du diable : remparts, tentes, tour, escaliers, tombes, têtes coupées, bougies |
 | `custom/vyshnoye_plane_base.json` | Base autour d'une carcasse d'avion près de Vyshnoye : MiG-21, stand de tir, dortoir (lits de camp, casiers), cratères, arbres couchés. À l'est de l'aile, la cargaison éventrée et une scène d'indice du lore (détail dans `secret/`, non versionné). Ces 21 objets ont le `customString` `manifeste` |
 | `custom/junkyard_base.json` | Casse auto au nord de la route de Berezino : dalle de béton à plat (sol 118,70) avec rampe d'accès depuis la route, des centaines d'épaves, piles de pneus, conteneurs, talus de rochers |
 | `custom/pustoshka_survivor_camp.json` | Camp de survivants à Pustoshka : enceinte d'épaves (bus, Volga, UAZ, camions), barbelés, bungalows, conteneurs ; au centre, un coin détente (feu de camp entouré de sièges, barbecue, tente de pique-nique) |
-| `custom/canibal_village.json` | Village de cannibales caché dans la clairière à 850 m à l'ouest de la base de Tisy, à 330 m au nord-ouest du petit poste militaire de la piste. Sentier d'approche depuis le poste : affaires abandonnées et sang, corps dévoré, pendus dans les arbres, barbelés, pieux à crânes, croix inversée, puis allée de crânes jusqu'à la porte. Palissade de rondins de 30 m de rayon avec un couloir d'entrée et un pendu sous le portique. Dedans : un corps sur une broche au-dessus du feu, une potence à 4 pendus, une boucherie (table de découpe, étals de viande, tas de corps, séchoir à peaux), un fumoir, un garde-manger (cage à barreaux ouverte d'un côté pour une porte de joueur, cages à bêtes), une fosse aux os et aux trophées, un autel (cercle de pieux à crânes, corps sur le billot, bougies, croix inversées), la hutte du chef, deux cabanes vides, des latrines, un mirador et 3 emplacements libres de 8 × 8 m (marqués par des piquets) pour les constructions des joueurs |
-| `custom/canibal_island.json` | Île des cannibales, créée en mer à 400 m au large de la plage du sud-ouest (630, 1120) : îlot de rochers jusqu'à 16 m de haut avec quelques souches et herbes, des pieux à crânes au sommet côté plage. Village sur pilotis côté large, caché de la plage : ponton de 36 × 20 m adossé aux rochers, échelles de remontée depuis l'eau et deux barques. Sur le ponton : hutte du chef et deux cabanes vides, foyer avec un corps sur la broche, boucherie, tas d'os et trophées, potences dont les pendus ont les pieds au-dessus des vagues. Passerelle vers le garde-manger isolé en mer (cage ouverte côté passerelle pour une porte de joueur), passerelle vers l'autel. Sous le ponton, squelettes, corps et barque coulée sur le fond |
+| `custom/canibal_village.json` | Village de cannibales caché dans la clairière à 850 m à l'ouest de la base de Tisy, à 330 m au nord-ouest du petit poste militaire de la piste. Sentier d'approche depuis le poste : affaires abandonnées et sang, corps dévoré, pendus dans les arbres, barbelés, pieux à crânes, croix inversée, puis allée de crânes jusqu'à la porte. Palissade de rondins de 30 m de rayon avec un couloir d'entrée et un pendu sous le portique. Dedans : un corps sur une broche au-dessus du feu, une potence à 4 pendus, une boucherie (table de découpe, étals de viande, tas de corps, séchoir à peaux), un fumoir, un garde-manger (cage à barreaux ouverte d'un côté pour une porte de joueur, cages à bêtes), une fosse aux os et aux trophées, un autel (cercle de pieux à crânes, corps sur le billot, bougies, croix inversées), la hutte du chef, deux cabanes vides, des latrines, un mirador et 3 emplacements libres de 8 × 8 m (marqués par des piquets) pour les constructions des joueurs. Fourrés, arbres morts et jeunes conifères autour de la palissade, orties et bardanes sur les charniers |
+| `custom/canibal_island.json` | Île des cannibales, créée en mer à 400 m au large de la plage du sud-ouest (630, 1120), en vrais rochers et arbres du jeu (objets .p3d) : falaises, un plateau à 13 m, un pic de 26 m côté continent, une aiguille à l'ouest, des bras rocheux qui abritent une crique, des hauts-fonds et des récifs au large. Pins, arbres morts, buissons et orties. Un escalier de pierre monte du ponton à un belvédère en bois au bord du plateau. Sur le plateau : grand gibet en T à deux pendus au-dessus de l'autel (billot, corps, bougies, sang, cercle de pieux à crânes), potences au bord des falaises dont les pendus pendent dans le vide, fosse aux corps et aux ossements, squelettes dans les rochers, pieux à crânes face au continent. Village sur pilotis côté large, caché de la plage : ponton de 36 × 20 m adossé aux falaises, échelles de remontée depuis l'eau et deux barques. Sur le ponton : hutte du chef et deux cabanes vides, foyer avec un corps sur la broche, boucherie, tas d'os et trophées, potences dont les pendus ont les pieds au-dessus des vagues. Passerelle vers le garde-manger isolé en mer (cage ouverte côté passerelle pour une porte de joueur), passerelle vers l'autel. Sous le ponton, squelettes, corps et barque coulée sur le fond |
 | `custom/pavlovo_secret_lab.json` | Laboratoire secret dans l'hôpital de la base militaire de Pavlovo, au cœur de la zone de gaz (il faut un équipement NBC). Hall d'accueil transformé en salle de tri : lits roulants alignés sous les vitres, moniteurs, patients restés attachés. Aile des bureaux convertie : laboratoire (microscopes, verrerie, paillasses, frigos à échantillons, tableau blanc, cages à animaux), salle d'opération (squelette sur la table, desserte, sang), dépôt des corps (sacs jaunes, brancard). Traînée de sang dans le couloir. À l'étage, le poste d'observation au-dessus du hall (bureau, PC, radio, squelette). Trois pendus accrochés au parapet du toit, sur la façade ; un poste de tir sur le toit. Devant, la route bouclée par l'armée (barrières HESCO, barbelés, nid de sacs de sable et BRDM tournés vers l'entrée, ambulance abandonnée). À l'ouest, un enclos grillagé : sas de décontamination, conteneur médical, tente de vaccination (chaises, doses, frigos), fosse commune en feu. Dans la cour derrière l'hôpital, deux rangées de cellules grillagées avec des Z enfermés (patients, infirmière, médecin), deux cellules forcées, projecteur, camion bâché et tas de corps sous le pipeline. Des Z (patients, médecins, NBC, soldats) sont recréés à chaque redémarrage |
 | `custom/cabanes_perchees.json` | Cabanes perchées pour joueurs solos, cachées dans des chênes de la carte (forêts, loin des routes et des villages). Chacune : grand plancher de pontons en bois (14 × 13 m) à environ 4 m, chalet en bois meublé à porte verrouillable (`Land_Camp_House_brown`), terrasse avec barbecue, table, chaises et pompe à eau, rambarde en planches tout autour, escalier en 2 volées. Rien de ramassable. **Fichier ignoré par git** (le dépôt est public) : les emplacements sont dans `secret/cabanes-perchees.md`, le fichier n'existe que sur le FTP et en local |
 | `custom/green_mountain_radio.json` | Studio de l'animateur radio à Green Mountain, au pied de la grande tour d'émission, dans la « prison militaire » (`Land_Mil_Barracks5`). Rez-de-chaussée, l'ancien bureau à gauche du couloir : console d'émission (le pupitre-émetteur de la station de Radio Zenit, fauteuil, horloge, haut-parleurs), sur la table d'origine et sa rallonge 2 radios de terrain, 2 batteries de voiture et 2 batteries de camion, régie (table et PC d'origine, poste radio, cassettes), table de podcast pour l'animateur et 3 invités (talkies en guise de micros, théière, boissons), isolation de fortune (tapis muraux, matelas debout, rideau épais sur la fenêtre ouest), second panneau radio et étagère de cassettes. Au bout du couloir, le salon des invités : canapé d'angle, fauteuils, table basse avec un poste pour écouter l'émission, lustre, mini-frigo et bar garni. Hall d'accueil (banc, portemanteau, carte, drapeau), cellule transformée en réserve (jerricans, cartons, câbles), tableau d'affichage dans le couloir. Dehors : groupe électrogène, antenne et câbles. Le gaz dynamique de Green Mountain est désactivé (position commentée avec le marqueur `Radio Green Mountain` dans `cfgeventspawns.xml`) |
@@ -165,7 +165,8 @@ Règles pour les mappings sur console :
 
 - uniquement des classes vanilla (`StaticObj_*`, `Land_*`…) : les classes `bldr_*` de DayZ Editor
   (mod BuilderItems) n'existent pas sur Xbox, et un chemin `.p3d` n'est accepté que pour les plantes et
-  les rochers, qui restent invisibles pour les joueurs (voir Météo) ;
+  les rochers (`DZ\plants…`, `DZ\rocks…`), visibles par les joueurs depuis DayZ 1.30 (voir Météo). Un
+  modèle se pose par son origine d'origine (pied de l'arbre), pas par le centre de sa boîte ;
 - les morceaux de route posés par mapping scintillent : utiliser des dalles de béton
   (`StaticObj_Panel_Concrete_*`) pour une chaussée ;
 - un décor plat posé au ras du sol ou sur un autre (plaques de neige, décalcomanies) scintille :
@@ -231,11 +232,17 @@ et les joueurs apparaissent au point (0, 0) de la carte.
 ## Construction
 
 Les vérifications de placement sont assouplies dans `cfggameplay.json` (`BaseBuildingData`) pour
-construire librement en RP : collisions, toit, pente, hauteur, terrain, plot de base et zones froides
+construire librement en RP : collisions, toit, pente, hauteur, terrain, plot de base
 (`disableIs…Check` à `true`, ainsi que `disablePerformRoofCheck` et `disableIsCollidingCheck` pour la
 construction). Restent actives : la collision avec les joueurs, l'interdiction de construire sous l'eau
 ou dans les zones interdites, et la distance de construction. Les bases et les conteneurs ne prennent
 pas de dégâts (`disableBaseDamage`, `disableContainerDamage`).
+
+Sol gelé : on ne peut pas creuser de potager quand la température de base est à 5 °C ou moins, dehors comme
+dans une serre (`disableColdAreaPlacementCheck` à `false`, réglage du jeu). C'est le cas tout l'hiver et pendant
+l'ambiance `hiver`. Un potager creusé avant le froid reste utilisable : la croissance des plantes ne dépend pas
+de la température. Le fichier vanilla de la console avait l'ancien nom `disableColdAreaBuildingCheck`, que le
+jeu ignore.
 
 Les boîtes de clous (`NailBox`, zones industrielles et fermes) sont multipliées par 5 dans
 `db/types.xml` (marqueur `Clous x5`, valeur vanilla en commentaire) : nominal 450, min 350 (avant 90 / 70).
@@ -439,30 +446,29 @@ n'ont pas de neige : elles demanderaient trop de plaques.
 
 `custom/tempete_arbres.json`, généré par `python3 tools/tempete/generate.py` (il réutilise les données du
 jeu lues par `tools/neige/`), est chargé seulement en tempête (`meteo/tempete/mappings.txt`). Ce sont des
-hêtres couchés (`StaticObj_d_FagusSylvatica_fallen`, arbre entier de 19 m, et `_fallenb`, tronçon de 4 m),
-posés là où la carte a des arbres :
+arbres couchés de l'essence de la forêt autour : hêtres (`StaticObj_d_FagusSylvatica_fallen`, arbre entier de
+19 m, et `_fallenb`, tronçon de 4 m), épicéas et pins (modèles `DZ\plants\tree\d_piceaabies_fallen*.p3d`,
+`d_PinusSylvestris_fallen*.p3d`, visibles depuis DayZ 1.30), posés là où la carte a des arbres :
 
-- en travers des routes (goudron, gravier, terre), au moins 1,2 km entre deux coupures, sauf dans
+- en travers des routes (hêtre de 19 m, ou épicéa de 14 m sur les routes étroites), au moins 1,2 km entre
+  deux coupures, sauf dans
   l'enceinte de Zelenogorsk ; les véhicules doivent faire un détour ;
 - couchés au bord des routes, sans les couper.
 
 Les troncs suivent la pente, et leur hauteur de pose est celle des mêmes arbres placés par Bohemia sur la
 carte. Pas d'arbre sur les ponts, dans les bâtiments ni sur nos mappings. Chaque arbre porte
-`customString` `travers` ou `bord`. État actuel : 1 040 arbres, dont 82 en travers d'une route.
+`customString` `travers` ou `bord`. État actuel : 1 027 arbres, dont 83 en travers d'une route.
 
-**Objets par chemin de modèle invisibles.** L'Object Spawner accepte des chemins `.p3d` de plantes et de
-rochers (`DZ\plants…`, `DZ\rocks…`), mais il les crée en objets locaux au serveur (`createLocal`), que les
-joueurs ne voient pas : la première version des arbres tombés (épicéas, pins, bouleaux, qui n'existent
-qu'en modèle) était invisible en jeu. Il faut une classe d'objet (`StaticObj_*`, `Land_*`…). Les chemins
-`.p3d` encore présents dans nos mappings (fougères, lierre, rochers dans `zeleno_enceinte.json` et
-`PZero_SpawnTest_LordBionik.json`) sont donc probablement invisibles aussi.
+**Objets par chemin de modèle.** L'Object Spawner accepte des chemins `.p3d` de plantes et de rochers
+(`DZ\plants…`, `DZ\rocks…`). Jusqu'à DayZ 1.30 Update 4 (novembre 2026), il les créait en objets locaux au
+serveur, invisibles pour les joueurs ; ils sont maintenant créés pour tous.
 
 ### Traces de brûlé (ambiance `canicule`)
 
 `custom/canicule_brulis.json`, généré par `python3 tools/canicule/generate.py`, est chargé seulement en
 canicule (`meteo/canicule/mappings.txt`) : groupes de traces de brûlé de Nasdara (une grande, quelques
-petites) en terrain dégagé autour des localités, posées comme les plaques de neige. Le lierre sec n'existe
-qu'en modèle (invisible, voir plus haut). État actuel : 718 traces.
+petites) en terrain dégagé autour des localités, posées comme les plaques de neige. Le lierre sec, qui
+n'existe qu'en modèle, avait été retiré quand les modèles étaient invisibles. État actuel : 718 traces.
 
 ### Carambolages, barrages et zombies sur les routes (ambiance `brouillard`)
 
@@ -522,7 +528,7 @@ Les décors de fête sont des mappings activés à la demande, indépendamment d
 
 | Fête | Mapping | Contenu |
 | --- | --- | --- |
-| `noel` | `custom/zeleno_christmas.json` | Enclos de Noël au centre de Zelenogorsk : sapins, traîneau, Père Noël, cadeaux, rennes, neige |
+| `noel` | `custom/zeleno_christmas.json` | Enclos de Noël au centre de Zelenogorsk : sapins, traîneau, Père Noël, cadeaux, rennes, neige. Active aussi les événements de Noël du jeu (voir plus bas) |
 | `halloween` | `custom/zeleno_halloween.json` | Même enclos en version Halloween (cimetière, chaudron sur le feu, champ de citrouilles, chèvre spooky) et petits décors dans toute la ville safe : citrouilles et citrouilles sculptées lumineuses |
 | `aucune` | — | Aucun mapping de fête |
 
@@ -566,6 +572,29 @@ proche à 3,5 km. Le loot des feux (catégories `SeasonalEvent` et `Firefighter`
 du loot restreint, dont le `nominal` est à 0, et les zombies de ces événements ont le même équipement
 que les autres. Proches de mappings : un feu, une zone spooky et ses zombies au château du diable
 (`devils_castle_secte.json`), un feu à 160 m du black market de Vybor et un à 288 m du shop admin.
+
+### Événements de Noël
+
+Le mode `noel` active aussi les éléments de Noël prévus par le jeu (désactivés sinon). Les modifications
+sont marquées `Noël (tools/fete.sh)` dans `db/` :
+
+| Élément | Détail |
+| --- | --- |
+| Sapins de Noël (`StaticChristmasTree`) | 12 sapins décorés dans les villes (positions de `cfgeventspawns.xml`), avec 10 à 15 objets de loot de Noël au pied (cadeaux) |
+| Crashs du traîneau (`StaticSantaCrash`) | 3 à 6 traîneaux du Père Noël écrasés (`Wreck_SantasSleigh`), parmi 20 positions, avec 10 à 15 objets de loot. Autour de chacun, 10 à 16 zombies Père Noël dans un rayon de 45 m (`<zone>` de `StaticSantaCrash` dans `cfgeventspawns.xml`, 1 + 1 dans le jeu de base) |
+| Zombies Père Noël (`InfectedSanta`) | En plus des crashs, 10 à 18 zombies Père Noël dans un rayon de 120 m autour de chacun des 12 sapins (zones `InfectedSanta` ajoutées à `env/zombie_territories.xml`), 150 au minimum sur la carte (50 dans le jeu de base) |
+| Loot de Noël | Cadeaux petits (10/5 chacun), moyens (6/3) et grands (3/1) : seulement aux sapins et aux traîneaux (usages `Town` et `Village` retirés pendant la fête). Pulls, bandeaux, gants, masque de Noël et bonnet de Morozko (6/3 chacun) : sapins et traîneaux. Sucres d'orge (15/8 chacun), bonnet et barbe de Père Noël (10/5) : maisons |
+
+Zone safe : aucun de ces éléments ne touche Zelenogorsk. La position du sapin de la ville et celle du crash
+sont commentées (`SafeZone Zelenogorsk`) ; le crash le plus proche est à 1,1 km de la zone safe et le sapin
+le plus proche à 3,2 km. Le contenu des cadeaux vient des presets `Xmas_*` de `cfgrandompresets.xml`, dont
+les objets du loot restreint sont commentés et remplacés, à la même probabilité, par des objets utiles
+(marqueur `Noël : remplace`) : fumigènes, boîtes de clous, graines de cannabis, lance-feux d'artifice,
+cadenas à code, jumelles, piles, chargeurs d'armes conservées (CZ527, CZ61, Saiga, PP19, MP5), rangers
+civiles, gilet anti-couteaux ; le loot des sapins et des traîneaux passe par le `nominal`,
+à 0 pour le loot restreint. Proches de mappings : un sapin et sa zone de zombies au centre de Novaya
+Petrovka (camp de gitans à environ 200 m), un à 280 m du black market de Vybor, un crash à 210 m du château
+de la secte, un à 65 m du pont de la prison.
 
 ## Outils
 

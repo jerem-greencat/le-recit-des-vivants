@@ -609,11 +609,17 @@
 		<cargo chance="1.0" name="Xmas_Weapons_Small">
 			<item name="Flaregun" chance="0.01" />
 			<!-- Loot restreint : <item name="M67Grenade" chance="0.10" /> -->
+			<item name="M18SmokeGrenade_Red" chance="0.10" /> <!-- Noël : remplace M67Grenade (loot restreint) -->
 			<!-- Loot restreint : <item name="RGD5Grenade" chance="0.10" /> -->
+			<item name="RDG2SmokeGrenade_White" chance="0.10" /> <!-- Noël : remplace RGD5Grenade (loot restreint) -->
 			<!-- Loot restreint : <item name="LandMineTrap" chance="0.10" /> -->
+			<item name="NailBox" chance="0.10" /> <!-- Noël : remplace LandMineTrap (loot restreint) -->
 			<!-- Loot restreint : <item name="Grenade_ChemGas" chance="0.02" /> -->
+			<item name="FireworksLauncher" chance="0.02" /> <!-- Noël : remplace Grenade_ChemGas (loot restreint) -->
 			<!-- Loot restreint : <item name="Ammo_40mm_Explosive" chance="0.02" /> -->
+			<item name="CannabisSeedsPack" chance="0.02" /> <!-- Noël : remplace Ammo_40mm_Explosive (loot restreint) -->
 			<!-- Loot restreint : <item name="Ammo_40mm_ChemGas" chance="0.02" /> -->
+			<item name="CombinationLock" chance="0.02" /> <!-- Noël : remplace Ammo_40mm_ChemGas (loot restreint) -->
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Ammo_Small">
 			<item name="Ammo_Flare" chance="0.01" />
@@ -635,7 +641,9 @@
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Mags_Small">
 			<!-- Loot restreint : <item name="Mag_M14_10Rnd" chance="0.076" /> -->
+			<item name="Mag_CZ527_5rnd" chance="0.076" /> <!-- Noël : remplace Mag_M14_10Rnd (loot restreint) -->
 			<!-- Loot restreint : <item name="Mag_M14_20Rnd" chance="0.076" /> -->
+			<item name="Mag_CZ61_20Rnd" chance="0.076" /> <!-- Noël : remplace Mag_M14_20Rnd (loot restreint) -->
 			<item name="Mag_Ruger1022_15Rnd" chance="0.076" />
 			<item name="Mag_FNX45_15Rnd" chance="0.076" />
 			<item name="Mag_Glock_15Rnd" chance="0.076" />
@@ -644,6 +652,7 @@
 			<item name="Mag_CZ75_15Rnd" chance="0.076" />
 			<item name="Mag_IJ70_8Rnd" chance="0.076" />
 			<!-- Loot restreint : <item name="Mag_SVD_10Rnd" chance="0.076" /> -->
+			<item name="Mag_Saiga_8Rnd" chance="0.076" /> <!-- Noël : remplace Mag_SVD_10Rnd (loot restreint) -->
 			<item name="Mag_P1_8Rnd" chance="0.076" />
 			<item name="Mag_CZ550_10rnd" chance="0.076" />
 			<item name="Mag_SSG82_5rnd" chance="0.076" />
@@ -698,7 +707,9 @@
 			<item name="Headtorch_Grey" chance="0.05" />
 			<item name="Headtorch_Black" chance="0.05" />
 			<!-- Loot restreint : <item name="NVGHeadstrap" chance="0.05" /> -->
+			<item name="Binoculars" chance="0.05" /> <!-- Noël : remplace NVGHeadstrap (loot restreint) -->
 			<!-- Loot restreint : <item name="NVGoggles" chance="0.01" /> -->
+			<item name="Battery9V" chance="0.01" /> <!-- Noël : remplace NVGoggles (loot restreint) -->
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Chemlights_Small">
 			<item name="Chemlight_Blue" chance="0.50" />
@@ -716,6 +727,7 @@
 			<item name="WoolCoat_RedCheck" chance="0.05" />
 			<item name="HuntingVest" chance="0.05" />
 			<!-- Loot restreint : <item name="CombatBoots_Grey" chance="0.05" /> -->
+			<item name="MilitaryBoots_Bluerock" chance="0.05" /> <!-- Noël : remplace CombatBoots_Grey (loot restreint) -->
 			<item name="HunterPants_Winter" chance="0.05" />
 			<item name="HuntingJacket_Winter" chance="0.05" />
 			<item name="NBCPantsGray" chance="0.01" />
@@ -760,7 +772,9 @@
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Fillers_Medium">
 			<!-- Loot restreint : <item name="ClaymoreMine" chance="0.33" /> -->
+			<item name="NailBox" chance="0.33" /> <!-- Noël : remplace ClaymoreMine (loot restreint) -->
 			<!-- Loot restreint : <item name="Plastic_Explosive" chance="0.33" /> -->
+			<item name="CannabisSeedsPack" chance="0.33" /> <!-- Noël : remplace Plastic_Explosive (loot restreint) -->
 			<item name="XmasLights" chance="0.33" />
 		</cargo>
 		<cargo chance="1.0" name="Xmas_Repairs_Medium">
@@ -774,6 +788,7 @@
 		</cargo>
 		<cargo chance="0.25" name="Xmas_Weapons_Large">
 			<!-- Loot restreint : <item name="PlateCarrierVest_Camo" chance="0.20" /> -->
+			<item name="PoliceVest" chance="0.20" /> <!-- Noël : remplace PlateCarrierVest_Camo (loot restreint) -->
 			<item name="MP5K" chance="0.20" />
 			<item name="PP19" chance="0.20" />
 			<item name="UMP45" chance="0.20" />
@@ -782,6 +797,8 @@
 		<cargo chance="0.25" name="Xmas_Mags_Large">
 			<item name="Mag_Saiga_Drum20Rnd" chance="0.05" />
 			<!-- Loot restreint : <item name="Mag_STANAG_60Rnd" chance="0.05" /> -->
+			<item name="Mag_PP19_64Rnd" chance="0.05" /> <!-- Noël : remplace Mag_STANAG_60Rnd (loot restreint) -->
 			<!-- Loot restreint : <item name="Mag_AKM_Drum75Rnd" chance="0.05" /> -->
+			<item name="Mag_MP5_30Rnd" chance="0.05" /> <!-- Noël : remplace Mag_AKM_Drum75Rnd (loot restreint) -->
 		</cargo>
 </randompresets>

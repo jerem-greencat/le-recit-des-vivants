@@ -4345,10 +4345,10 @@
         <usage name="Village"/>
     </type>
     <type name="Candycane_Green">
-        <nominal>0</nominal>
+        <nominal>15</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>8</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -4359,10 +4359,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="Candycane_Red">
-        <nominal>0</nominal>
+        <nominal>15</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>8</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -4373,10 +4373,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="Candycane_RedGreen">
-        <nominal>0</nominal>
+        <nominal>15</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>8</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -4387,10 +4387,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="Candycane_Yellow">
-        <nominal>0</nominal>
+        <nominal>15</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>8</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -5041,10 +5041,10 @@
         <value name="Tier1"/>
     </type>
     <type name="ChristmasHeadband_Antlers">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -5053,10 +5053,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="ChristmasHeadband_Gingerbread">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -5065,10 +5065,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="ChristmasHeadband_Trees">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -7050,10 +7050,10 @@
         <usage name="Lunapark"/>
     </type>
     <type name="EyeMask_Christmas">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8482,10 +8482,10 @@
         <category name="clothes"/>
     </type>
     <type name="GiftBox_Large_1">
-        <nominal>0</nominal>
+        <nominal>3</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>1</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8493,15 +8493,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Large_2">
-        <nominal>0</nominal>
+        <nominal>3</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>1</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8509,15 +8509,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Large_3">
-        <nominal>0</nominal>
+        <nominal>3</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>1</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8525,15 +8525,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Large_4">
-        <nominal>0</nominal>
+        <nominal>3</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>1</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8541,15 +8541,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Medium_1">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8557,15 +8557,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Medium_2">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8573,15 +8573,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Medium_3">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8589,15 +8589,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Medium_4">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8605,15 +8605,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Small_1">
-        <nominal>0</nominal>
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8621,15 +8621,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Small_2">
-        <nominal>0</nominal>
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8637,15 +8637,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Small_3">
-        <nominal>0</nominal>
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8653,15 +8653,15 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftBox_Small_4">
-        <nominal>0</nominal>
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>7200</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -8669,8 +8669,8 @@
         <category name="containers"/>
         <tag name="floor"/>
         <tag name="shelves"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
+        <!-- Noël (tools/fete.sh) : <usage name="Town"/> retiré, cadeaux seulement aux sapins et traîneaux -->
+        <!-- Noël (tools/fete.sh) : <usage name="Village"/> retiré, cadeaux seulement aux sapins et traîneaux -->
         <usage name="SeasonalEvent"/>
     </type>
     <type name="GiftWrapPaper">
@@ -14261,10 +14261,10 @@
         <usage name="School"/>
     </type>
     <type name="MorozkoHat">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -17513,10 +17513,10 @@
         <category name="tools"/>
     </type>
     <type name="SantasBeard">
-        <nominal>0</nominal>
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -17528,10 +17528,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="SantasHat">
-        <nominal>0</nominal>
+        <nominal>10</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>5</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -20003,10 +20003,10 @@
         <value name="Tier4"/>
     </type>
     <type name="Sweater_ChristmasBlue">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -20015,10 +20015,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="Sweater_ChristmasGreen">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -20027,10 +20027,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="Sweater_ChristmasRed">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -22258,10 +22258,10 @@
         <usage name="Police"/>
     </type>
     <type name="WoolGlovesFingerless_ChristmasBlue">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -22270,10 +22270,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="WoolGlovesFingerless_ChristmasRed">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -22333,10 +22333,10 @@
         <usage name="Police"/>
     </type>
     <type name="WoolGloves_ChristmasBlue">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -22345,10 +22345,10 @@
         <usage name="SeasonalEvent"/>
     </type>
     <type name="WoolGloves_ChristmasRed">
-        <nominal>0</nominal>
+        <nominal>6</nominal> <!-- Noël (tools/fete.sh) : 0 -->
         <lifetime>14400</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>3</min> <!-- Noël (tools/fete.sh) : 0 -->
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>

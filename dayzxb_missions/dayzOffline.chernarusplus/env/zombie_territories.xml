@@ -167,6 +167,21 @@
         <zone name="InfectedSpooky" smin="0" smax="0" dmin="8" dmax="16" x="6895" z="11430" r="120"/>
         <zone name="InfectedSpooky" smin="0" smax="0" dmin="8" dmax="16" x="10220" z="12030" r="120"/>
     </territory>
+    <territory color="4294901760">
+        <!-- Noël : zombies Père Noël (InfectedSanta) autour des sapins de StaticChristmasTree, actifs seulement avec tools/fete.sh noel ; pas de zone à Zelenogorsk -->
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="6560" z="2462" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="1653" z="14231" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="3801" z="8848" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="9442" z="8829" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="7903" z="12577" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="11618" z="14664" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="12830" z="10115" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="11222" z="12226" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="3472" z="12988" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="13933" z="13228" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="12023" z="9083" r="120"/>
+        <zone name="InfectedSanta" smin="0" smax="0" dmin="10" dmax="18" x="10469" z="2373" r="120"/>
+    </territory>
     <territory color="2575065676">
         <zone name="InfectedVillage" smin="0" smax="0" dmin="16" dmax="24" x="6022.53" z="7788.68" r="150"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="16" dmax="24" x="7198.67" z="7649.43" r="130"/>
