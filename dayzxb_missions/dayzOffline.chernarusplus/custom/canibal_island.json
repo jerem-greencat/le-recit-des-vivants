@@ -36,7 +36,7 @@
             "name": "DZ\\plants\\tree\\t_fagussylvatica_3s.p3d",
             "pos": [
                 613.458984375,
-                6.221837997436523,
+                13.5617,
                 1150.1248779296876
             ],
             "ypr": [
@@ -52,7 +52,7 @@
             "name": "DZ\\plants\\tree\\t_fraxinusexcelsior_2f.p3d",
             "pos": [
                 619.5751953125,
-                5.148056983947754,
+                13.7062,
                 1154.614990234375
             ],
             "ypr": [
@@ -68,7 +68,7 @@
             "name": "DZ\\plants\\tree\\t_juglansregia_2s.p3d",
             "pos": [
                 635.710205078125,
-                0.9658403396606445,
+                6.6863,
                 1166.6595458984376
             ],
             "ypr": [
@@ -84,7 +84,7 @@
             "name": "DZ\\plants\\tree\\t_larixdecidua_2fb.p3d",
             "pos": [
                 626.7301025390625,
-                3.420689582824707,
+                8.8796,
                 1164.096923828125
             ],
             "ypr": [
@@ -100,7 +100,7 @@
             "name": "DZ\\plants\\tree\\t_larixdecidua_2fb.p3d",
             "pos": [
                 624.1114501953125,
-                0.2580423355102539,
+                7.3089,
                 1162.8089599609376
             ],
             "ypr": [
@@ -116,8 +116,8 @@
             "name": "DZ\\plants\\tree\\t_fagussylvatica_3fb_test.p3d",
             "pos": [
                 646.5900268554688,
-                9.705330848693848,
-                1149.449951171875
+                9.1286,
+                1148.45
             ],
             "ypr": [
                 0.0,
@@ -132,7 +132,7 @@
             "name": "DZ\\plants\\tree\\t_fagussylvatica_3s.p3d",
             "pos": [
                 630.6058959960938,
-                6.579700469970703,
+                13.0074,
                 1142.26953125
             ],
             "ypr": [
@@ -147,9 +147,9 @@
         {
             "name": "DZ\\plants\\tree\\t_larixdecidua_3fb.p3d",
             "pos": [
-                641.3875122070313,
-                4.5468034744262699,
-                1139.228271484375
+                640.3875,
+                5.8703,
+                1138.2283
             ],
             "ypr": [
                 0.0,
@@ -164,7 +164,7 @@
             "name": "DZ\\plants\\tree\\t_pinussylvestris_2s.p3d",
             "pos": [
                 641.3890380859375,
-                12.644742012023926,
+                11.4818,
                 1146.2916259765626
             ],
             "ypr": [
@@ -180,7 +180,7 @@
             "name": "DZ\\plants\\tree\\t_quercusrobur_2sb.p3d",
             "pos": [
                 651.4891357421875,
-                2.1439285278320314,
+                4.1353,
                 1138.4193115234376
             ],
             "ypr": [
@@ -196,8 +196,8 @@
             "name": "DZ\\plants\\tree\\t_populusalba_2s.p3d",
             "pos": [
                 653.219482421875,
-                3.286808967590332,
-                1155.1890869140626
+                6.7391,
+                1156.1891
             ],
             "ypr": [
                 0.0,
@@ -237,390 +237,6 @@
                 -1.0006928443908692
             ],
             "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                621.0,
-                0.5509999990463257,
-                1143.0
-            ],
-            "ypr": [
-                -43.979984283447269,
-                0.0,
-                0.0
-            ],
-            "scale": 2.3999998569488527,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                643.0,
-                -0.414000004529953,
-                1145.0
-            ],
-            "ypr": [
-                -42.670013427734378,
-                0.0,
-                0.0
-            ],
-            "scale": 2.200000047683716,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                631.0,
-                -1.4490000009536744,
-                1158.0
-            ],
-            "ypr": [
-                152.1699981689453,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.999999761581421,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                605.0,
-                -4.314000129699707,
-                1133.0
-            ],
-            "ypr": [
-                -119.7399673461914,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.5999999046325684,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                656.0,
-                -4.314000129699707,
-                1131.0
-            ],
-            "ypr": [
-                -14.059988975524903,
-                0.0,
-                0.0
-            ],
-            "scale": 1.5499998331069947,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                632.0,
-                -5.618000030517578,
-                1134.0
-            ],
-            "ypr": [
-                132.2899932861328,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.3499999046325684,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                610.0,
-                -3.443000078201294,
-                1151.0
-            ],
-            "ypr": [
-                -60.0799674987793,
-                0.0,
-                0.0
-            ],
-            "scale": 1.7000000476837159,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                652.0,
-                -4.145999908447266,
-                1157.0
-            ],
-            "ypr": [
-                -22.819978713989259,
-                0.0,
-                0.0
-            ],
-            "scale": 1.4999998807907105,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                594.0,
-                -6.502999782562256,
-                1126.0
-            ],
-            "ypr": [
-                -157.74996948242188,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.2499998807907105,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                602.0,
-                -7.223999977111816,
-                1094.0
-            ],
-            "ypr": [
-                -24.629980087280275,
-                0.0,
-                0.0
-            ],
-            "scale": 1.1999999284744263,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                654.0,
-                -7.125,
-                1088.0
-            ],
-            "ypr": [
-                57.27001190185547,
-                0.0,
-                0.0
-            ],
-            "scale": 1.1999999284744263,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Rubble_Rocks1",
-            "pos": [
-                642.0,
-                -5.223999977111816,
-                1167.0
-            ],
-            "ypr": [
-                -18.179983139038087,
-                0.0,
-                0.0
-            ],
-            "scale": 1.2999998331069947,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_d_FagusSylvatica_stump",
-            "pos": [
-                620.6060180664063,
-                14.836312294006348,
-                1147.490966796875
-            ],
-            "ypr": [
-                92.41999816894531,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Terrain_Livonia_GrassPatch",
-            "pos": [
-                619.4668579101563,
-                15.603360176086426,
-                1144.1591796875
-            ],
-            "ypr": [
-                -82.84999084472656,
-                0.0,
-                0.0
-            ],
-            "scale": 0.9029999375343323,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_d_FagusSylvatica_stump",
-            "pos": [
-                639.5440063476563,
-                9.617692947387696,
-                1151.125
-            ],
-            "ypr": [
-                -65.99996948242188,
-                0.0,
-                0.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Terrain_Livonia_GrassPatch",
-            "pos": [
-                640.5770874023438,
-                13.739612579345704,
-                1146.0269775390626
-            ],
-            "ypr": [
-                -135.94000244140626,
-                0.0,
-                -0.0
-            ],
-            "scale": 0.8849999308586121,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_d_FagusSylvatica_stump",
-            "pos": [
-                645.4080200195313,
-                9.194969177246094,
-                1141.2440185546876
-            ],
-            "ypr": [
-                -160.32998657226563,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_d_FagusSylvatica_stump",
-            "pos": [
-                632.6724853515625,
-                12.198695182800293,
-                1155.859130859375
-            ],
-            "ypr": [
-                -11.149945259094239,
-                0.0,
-                0.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_d_FagusSylvatica_stump",
-            "pos": [
-                624.968994140625,
-                7.0544843673706059,
-                1157.2430419921876
-            ],
-            "ypr": [
-                143.22999572753907,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_d_FagusSylvatica_stump",
-            "pos": [
-                631.3990478515625,
-                11.151374816894532,
-                1158.3013916015626
-            ],
-            "ypr": [
-                -169.7799835205078,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_d_FagusSylvatica_stump",
-            "pos": [
-                604.73291015625,
-                3.653914451599121,
-                1150.2493896484376
-            ],
-            "ypr": [
-                138.3200225830078,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_d_FagusSylvatica_stump",
-            "pos": [
-                615.8389892578125,
-                12.72292709350586,
-                1148.385986328125
-            ],
-            "ypr": [
-                169.64999389648438,
-                0.0,
-                -0.0
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Terrain_Livonia_GrassPatch",
-            "pos": [
-                604.3263549804688,
-                5.253227710723877,
-                1132.561279296875
-            ],
-            "ypr": [
-                20.040000915527345,
-                0.0,
-                0.0
-            ],
-            "scale": 0.9989999532699585,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Terrain_Livonia_GrassPatch",
-            "pos": [
-                652.5250244140625,
-                4.704999923706055,
-                1133.9510498046876
-            ],
-            "ypr": [
-                29.959999084472658,
-                0.0,
-                0.0
-            ],
-            "scale": 0.9219999313354492,
             "enableCEPersistency": 0,
             "customString": ""
         },
@@ -4241,134 +3857,6 @@
             "customString": ""
         },
         {
-            "name": "StaticObj_Misc_Timbers_Log5",
-            "pos": [
-                642.7869873046875,
-                10.758000373840332,
-                1152.20703125
-            ],
-            "ypr": [
-                -37.790008544921878,
-                5.739999771118164,
-                5.320000171661377
-            ],
-            "scale": 1.1999999284744263,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Forest_DeerSkeleton_Skull",
-            "pos": [
-                643.122802734375,
-                12.911096572875977,
-                1152.012939453125
-            ],
-            "ypr": [
-                -154.62998962402345,
-                -3.509999990463257,
-                -55.57999801635742
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Misc_Timbers_Log5",
-            "pos": [
-                624.60302734375,
-                7.3520002365112309,
-                1158.012939453125
-            ],
-            "ypr": [
-                27.24000358581543,
-                -4.829999923706055,
-                4.030000686645508
-            ],
-            "scale": 1.1999999284744263,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Forest_DeerSkeleton_Skull",
-            "pos": [
-                624.8829956054688,
-                9.428409576416016,
-                1157.779541015625
-            ],
-            "ypr": [
-                -156.7999725341797,
-                -3.509999990463257,
-                -55.57999801635742
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Misc_Timbers_Log5",
-            "pos": [
-                648.7830200195313,
-                5.427000045776367,
-                1157.60595703125
-            ],
-            "ypr": [
-                -111.17996978759766,
-                -3.309999704360962,
-                -5.369998931884766
-            ],
-            "scale": 1.2000000476837159,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Forest_DeerSkeleton_Skull",
-            "pos": [
-                648.7778930664063,
-                7.604447841644287,
-                1157.2745361328126
-            ],
-            "ypr": [
-                -149.83999633789063,
-                -3.509999990463257,
-                -55.57999801635742
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Misc_Timbers_Log5",
-            "pos": [
-                646.030029296875,
-                7.380000114440918,
-                1154.719970703125
-            ],
-            "ypr": [
-                125.29000091552735,
-                4.75,
-                -5.400000095367432
-            ],
-            "scale": 1.1999999284744263,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
-            "name": "StaticObj_Forest_DeerSkeleton_Skull",
-            "pos": [
-                646.1423950195313,
-                9.464583396911621,
-                1154.7879638671876
-            ],
-            "ypr": [
-                -160.99998474121095,
-                -3.509999990463257,
-                -55.57999801635742
-            ],
-            "scale": 1.0,
-            "enableCEPersistency": 0,
-            "customString": ""
-        },
-        {
             "name": "FemaleIrenaHead",
             "pos": [
                 615.6058349609375,
@@ -4461,6 +3949,3078 @@
                 -0.0
             ],
             "scale": 0.9999997615814209,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith1.p3d",
+            "pos": [
+                630.0,
+                -9.9232,
+                1150.0
+            ],
+            "ypr": [
+                90.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.45,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_wallv.p3d",
+            "pos": [
+                652.0,
+                -3.7787,
+                1170.0
+            ],
+            "ypr": [
+                200.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.5,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_spike1.p3d",
+            "pos": [
+                603.0,
+                -0.7749,
+                1162.0
+            ],
+            "ypr": [
+                70.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.85,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_wallh1.p3d",
+            "pos": [
+                595.0,
+                -4.5965,
+                1148.0
+            ],
+            "ypr": [
+                172.0,
+                -6.0,
+                0.0
+            ],
+            "scale": 0.55,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith2.p3d",
+            "pos": [
+                609.0,
+                0.2402,
+                1148.0
+            ],
+            "ypr": [
+                20.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith4.p3d",
+            "pos": [
+                600.0,
+                -0.4313,
+                1133.0
+            ],
+            "ypr": [
+                60.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.1,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith2.p3d",
+            "pos": [
+                656.0,
+                1.2402,
+                1157.0
+            ],
+            "ypr": [
+                10.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_spike2.p3d",
+            "pos": [
+                662.0,
+                -1.4854,
+                1144.0
+            ],
+            "ypr": [
+                70.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_spike2.p3d",
+            "pos": [
+                679.0,
+                0.5146,
+                1131.0
+            ],
+            "ypr": [
+                30.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith2.p3d",
+            "pos": [
+                673.0,
+                -1.3656,
+                1145.0
+            ],
+            "ypr": [
+                -20.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_apart1.p3d",
+            "pos": [
+                668.0,
+                0.0331,
+                1155.0
+            ],
+            "ypr": [
+                50.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith2.p3d",
+            "pos": [
+                616.0,
+                -0.0627,
+                1159.0
+            ],
+            "ypr": [
+                40.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.3,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith2.p3d",
+            "pos": [
+                643.0,
+                -0.0627,
+                1160.0
+            ],
+            "ypr": [
+                -30.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.3,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith3.p3d",
+            "pos": [
+                650.0,
+                3.1658,
+                1146.0
+            ],
+            "ypr": [
+                15.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_wallh1.p3d",
+            "pos": [
+                628.0,
+                -4.4083,
+                1167.0
+            ],
+            "ypr": [
+                95.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.6,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_wallh3.p3d",
+            "pos": [
+                625.0,
+                -2.0594,
+                1175.0
+            ],
+            "ypr": [
+                10.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith3.p3d",
+            "pos": [
+                607.0,
+                -0.8342,
+                1176.0
+            ],
+            "ypr": [
+                120.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_apart2.p3d",
+            "pos": [
+                641.0,
+                0.8265,
+                1178.0
+            ],
+            "ypr": [
+                -30.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_wallh3.p3d",
+            "pos": [
+                616.0,
+                -1.3729,
+                1136.0
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_spike2.p3d",
+            "pos": [
+                652.0,
+                -0.9883,
+                1138.0
+            ],
+            "ypr": [
+                75.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_spike1.p3d",
+            "pos": [
+                598.0,
+                -9.1277,
+                1092.0
+            ],
+            "ypr": [
+                15.0,
+                10.0,
+                0.0
+            ],
+            "scale": 0.6,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith1.p3d",
+            "pos": [
+                612.0,
+                -9.7073,
+                1074.0
+            ],
+            "ypr": [
+                80.0,
+                6.0,
+                0.0
+            ],
+            "scale": 0.7,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_spike1.p3d",
+            "pos": [
+                655.0,
+                -9.0776,
+                1086.0
+            ],
+            "ypr": [
+                -40.0,
+                0.0,
+                8.0
+            ],
+            "scale": 0.65,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith1.p3d",
+            "pos": [
+                663.0,
+                -10.6745,
+                1098.0
+            ],
+            "ypr": [
+                140.0,
+                -5.0,
+                0.0
+            ],
+            "scale": 0.7,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_spike1.p3d",
+            "pos": [
+                638.0,
+                -11.2374,
+                1072.0
+            ],
+            "ypr": [
+                10.0,
+                0.0,
+                12.0
+            ],
+            "scale": 0.6,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_spike1.p3d",
+            "pos": [
+                588.0,
+                -9.0014,
+                1120.0
+            ],
+            "ypr": [
+                200.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.55,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith1.p3d",
+            "pos": [
+                685.0,
+                -9.7073,
+                1112.0
+            ],
+            "ypr": [
+                30.0,
+                0.0,
+                -6.0
+            ],
+            "scale": 0.7,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_wallh1.p3d",
+            "pos": [
+                600.0,
+                -23.1125,
+                1160.0
+            ],
+            "ypr": [
+                80.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_wallh1.p3d",
+            "pos": [
+                663.0,
+                -23.1125,
+                1150.0
+            ],
+            "ypr": [
+                100.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_wallh1.p3d",
+            "pos": [
+                632.0,
+                -23.4125,
+                1170.0
+            ],
+            "ypr": [
+                95.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith1.p3d",
+            "pos": [
+                676.0,
+                -18.7398,
+                1130.0
+            ],
+            "ypr": [
+                30.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\rocks\\rock_monolith1.p3d",
+            "pos": [
+                597.0,
+                -18.9398,
+                1136.0
+            ],
+            "ypr": [
+                -20.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Pier_Wooden3_Platform",
+            "pos": [
+                637.15,
+                0.21,
+                1130.75
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Land_Castle_Stairs_nolc",
+            "pos": [
+                631.0,
+                6.17,
+                1134.9
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Pier_Wooden3_Platform",
+            "pos": [
+                634.8,
+                10.83,
+                1141.0
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                628.0,
+                18.2944,
+                1154.0
+            ],
+            "ypr": [
+                15.0,
+                0.0,
+                0.0
+            ],
+            "scale": 3.1,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                628.0,
+                22.6494,
+                1154.0
+            ],
+            "ypr": [
+                90.0,
+                90.0,
+                180.0
+            ],
+            "scale": 1.3,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Hanged_doctor",
+            "pos": [
+                626.25,
+                18.5824,
+                1154.0
+            ],
+            "ypr": [
+                -93.871,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Hanged_civil",
+            "pos": [
+                629.75,
+                18.5824,
+                1154.0
+            ],
+            "ypr": [
+                24.34,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                627.9,
+                23.3294,
+                1154.25
+            ],
+            "ypr": [
+                20.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 1.1,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_WoodBlock",
+            "pos": [
+                628.0,
+                14.0593,
+                1150.0
+            ],
+            "ypr": [
+                90.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.4,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_HumanSkeleton",
+            "pos": [
+                628.06,
+                14.4893,
+                1150.04
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candle",
+            "pos": [
+                629.6,
+                13.5111,
+                1150.0
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candle",
+            "pos": [
+                629.1314,
+                13.576,
+                1151.1314
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candle",
+            "pos": [
+                628.0,
+                13.6642,
+                1151.6
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candle",
+            "pos": [
+                626.8686,
+                13.7104,
+                1151.1314
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candle",
+            "pos": [
+                626.4,
+                13.6677,
+                1150.0
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candle",
+            "pos": [
+                626.8686,
+                13.5767,
+                1148.8686
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candle",
+            "pos": [
+                628.0,
+                13.4884,
+                1148.4
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "Candle",
+            "pos": [
+                629.1314,
+                13.4846,
+                1148.8686
+            ],
+            "ypr": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "VomitBloodGround",
+            "pos": [
+                629.0673,
+                13.5183,
+                1150.0128
+            ],
+            "ypr": [
+                112.523,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "VomitBloodGround",
+            "pos": [
+                627.7745,
+                13.6586,
+                1151.2545
+            ],
+            "ypr": [
+                -75.369,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "VomitBloodGround",
+            "pos": [
+                629.0876,
+                13.5244,
+                1149.6446
+            ],
+            "ypr": [
+                163.067,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "VomitBloodGround",
+            "pos": [
+                628.3919,
+                13.5749,
+                1149.7803
+            ],
+            "ypr": [
+                -28.536,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                633.0963,
+                14.4865,
+                1151.0331
+            ],
+            "ypr": [
+                117.06,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                633.3463,
+                16.2665,
+                1151.1131
+            ],
+            "ypr": [
+                114.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                631.5158,
+                14.7923,
+                1153.8313
+            ],
+            "ypr": [
+                -173.311,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                631.2658,
+                16.5723,
+                1153.7413
+            ],
+            "ypr": [
+                -67.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                628.5923,
+                15.0381,
+                1155.1662
+            ],
+            "ypr": [
+                150.62,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                628.8423,
+                16.8181,
+                1155.2462
+            ],
+            "ypr": [
+                114.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                625.4426,
+                15.072,
+                1154.5277
+            ],
+            "ypr": [
+                -5.137,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                625.2026,
+                16.852,
+                1154.4177
+            ],
+            "ypr": [
+                -70.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                623.2697,
+                14.9954,
+                1152.1598
+            ],
+            "ypr": [
+                -71.947,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                623.1697,
+                16.7754,
+                1152.4098
+            ],
+            "ypr": [
+                20.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                622.9037,
+                14.8041,
+                1148.9669
+            ],
+            "ypr": [
+                -132.991,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                623.1537,
+                16.5841,
+                1149.0469
+            ],
+            "ypr": [
+                114.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                624.4842,
+                14.6522,
+                1146.1687
+            ],
+            "ypr": [
+                169.79,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                624.2442,
+                16.4322,
+                1146.0587
+            ],
+            "ypr": [
+                -70.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                627.4077,
+                14.508,
+                1144.8338
+            ],
+            "ypr": [
+                -27.156,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                627.6577,
+                16.288,
+                1144.9138
+            ],
+            "ypr": [
+                114.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                630.5574,
+                14.398,
+                1145.4723
+            ],
+            "ypr": [
+                71.99,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                630.8074,
+                16.178,
+                1145.5523
+            ],
+            "ypr": [
+                114.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                632.7303,
+                14.3587,
+                1147.8402
+            ],
+            "ypr": [
+                77.167,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                632.4803,
+                16.1387,
+                1147.7502
+            ],
+            "ypr": [
+                -67.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                619.0,
+                15.9063,
+                1141.5
+            ],
+            "ypr": [
+                -50.747,
+                0.0,
+                0.0
+            ],
+            "scale": 2.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                619.0,
+                18.7963,
+                1140.05
+            ],
+            "ypr": [
+                0.0,
+                90.0,
+                180.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Hanged_civil",
+            "pos": [
+                619.0,
+                14.6963,
+                1138.9
+            ],
+            "ypr": [
+                -76.596,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                618.75,
+                19.2363,
+                1141.41
+            ],
+            "ypr": [
+                -67.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                640.0,
+                14.8986,
+                1141.5
+            ],
+            "ypr": [
+                -151.241,
+                0.0,
+                0.0
+            ],
+            "scale": 2.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                640.0,
+                17.7886,
+                1140.05
+            ],
+            "ypr": [
+                0.0,
+                90.0,
+                180.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Hanged_doctor",
+            "pos": [
+                640.0,
+                13.6886,
+                1138.9
+            ],
+            "ypr": [
+                61.261,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                640.25,
+                18.2286,
+                1141.58
+            ],
+            "ypr": [
+                114.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                612.0,
+                16.3564,
+                1150.0
+            ],
+            "ypr": [
+                161.39,
+                0.0,
+                0.0
+            ],
+            "scale": 2.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                610.55,
+                19.2464,
+                1150.0
+            ],
+            "ypr": [
+                90.0,
+                90.0,
+                180.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Hanged_doctor",
+            "pos": [
+                609.4,
+                15.1464,
+                1150.0
+            ],
+            "ypr": [
+                -144.861,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                611.76,
+                19.6864,
+                1149.89
+            ],
+            "ypr": [
+                -70.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                614.0,
+                8.1926,
+                1161.0
+            ],
+            "ypr": [
+                163.386,
+                -4.922,
+                3.375
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                613.9,
+                10.2826,
+                1161.25
+            ],
+            "ypr": [
+                20.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                622.0,
+                9.1222,
+                1163.0
+            ],
+            "ypr": [
+                -37.902,
+                3.051,
+                5.886
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                621.9,
+                11.2122,
+                1163.25
+            ],
+            "ypr": [
+                20.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                631.0,
+                9.5243,
+                1164.0
+            ],
+            "ypr": [
+                -173.07,
+                1.323,
+                5.342
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                630.75,
+                11.6143,
+                1163.91
+            ],
+            "ypr": [
+                -67.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                639.0,
+                10.208,
+                1162.0
+            ],
+            "ypr": [
+                54.154,
+                -1.409,
+                4.234
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                638.76,
+                12.298,
+                1161.89
+            ],
+            "ypr": [
+                -70.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                606.0,
+                14.4312,
+                1166.0
+            ],
+            "ypr": [
+                62.916,
+                -0.896,
+                -2.522
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                605.9,
+                16.5212,
+                1166.25
+            ],
+            "ypr": [
+                20.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                651.0,
+                21.425,
+                1166.0
+            ],
+            "ypr": [
+                -58.345,
+                3.275,
+                -2.451
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                650.76,
+                23.515,
+                1165.89
+            ],
+            "ypr": [
+                -70.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                657.0,
+                12.0637,
+                1160.0
+            ],
+            "ypr": [
+                94.251,
+                5.421,
+                4.491
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                656.76,
+                14.1537,
+                1159.89
+            ],
+            "ypr": [
+                -70.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                667.0,
+                4.827,
+                1153.0
+            ],
+            "ypr": [
+                23.789,
+                0.725,
+                2.919
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                666.9,
+                6.917,
+                1153.25
+            ],
+            "ypr": [
+                20.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                600.0,
+                9.0067,
+                1150.0
+            ],
+            "ypr": [
+                168.236,
+                -0.227,
+                5.414
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                599.76,
+                11.0967,
+                1149.89
+            ],
+            "ypr": [
+                -70.9,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Misc_Timbers_Log5",
+            "pos": [
+                674.0,
+                7.8901,
+                1140.0
+            ],
+            "ypr": [
+                -155.981,
+                4.131,
+                5.582
+            ],
+            "scale": 1.2,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Skull",
+            "pos": [
+                673.75,
+                9.9801,
+                1139.91
+            ],
+            "ypr": [
+                -67.2,
+                -3.5,
+                -55.6
+            ],
+            "scale": 0.9,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile2",
+            "pos": [
+                616.0,
+                13.9872,
+                1150.0
+            ],
+            "ypr": [
+                54.199,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile4",
+            "pos": [
+                617.8,
+                14.0307,
+                1151.2
+            ],
+            "ypr": [
+                -169.204,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Pile",
+            "pos": [
+                614.4,
+                13.9316,
+                1150.8
+            ],
+            "ypr": [
+                11.198,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_DeerSkeleton_Pile",
+            "pos": [
+                616.6,
+                13.742,
+                1148.3
+            ],
+            "ypr": [
+                22.108,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Dead_pile1",
+            "pos": [
+                615.2,
+                13.8705,
+                1148.4
+            ],
+            "ypr": [
+                21.243,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_HumanSkeleton",
+            "pos": [
+                614.1059,
+                13.8269,
+                1149.8954
+            ],
+            "ypr": [
+                -46.409,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_HumanSkeleton",
+            "pos": [
+                618.0761,
+                13.8572,
+                1150.7165
+            ],
+            "ypr": [
+                167.706,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_HumanSkeleton",
+            "pos": [
+                616.0584,
+                14.0021,
+                1152.2452
+            ],
+            "ypr": [
+                132.849,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_HumanSkeleton",
+            "pos": [
+                626.0,
+                9.4645,
+                1168.0
+            ],
+            "ypr": [
+                -115.463,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_HumanSkeleton",
+            "pos": [
+                608.0,
+                5.077,
+                1158.0
+            ],
+            "ypr": [
+                115.276,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_HumanSkeleton",
+            "pos": [
+                661.0,
+                2.1527,
+                1152.0
+            ],
+            "ypr": [
+                36.908,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "StaticObj_Forest_HumanSkeleton",
+            "pos": [
+                598.0,
+                5.5098,
+                1140.0
+            ],
+            "ypr": [
+                114.92,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_2f.p3d",
+            "pos": [
+                643.0568,
+                6.6835,
+                1157.3526
+            ],
+            "ypr": [
+                61.04,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0504,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_piceaabies_3d.p3d",
+            "pos": [
+                659.374,
+                5.5705,
+                1164.0411
+            ],
+            "ypr": [
+                -64.186,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0744,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3d.p3d",
+            "pos": [
+                679.7694,
+                2.7352,
+                1134.3765
+            ],
+            "ypr": [
+                174.951,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_quercusRobur_2d.p3d",
+            "pos": [
+                636.3816,
+                6.609,
+                1159.4463
+            ],
+            "ypr": [
+                25.456,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0361,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3d.p3d",
+            "pos": [
+                605.282,
+                9.0932,
+                1145.1047
+            ],
+            "ypr": [
+                -22.102,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8854,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3d.p3d",
+            "pos": [
+                609.5364,
+                3.3619,
+                1176.0576
+            ],
+            "ypr": [
+                147.667,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9848,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_2s.p3d",
+            "pos": [
+                640.9588,
+                6.2797,
+                1170.7762
+            ],
+            "ypr": [
+                -51.87,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0053,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_2s.p3d",
+            "pos": [
+                595.188,
+                4.2285,
+                1134.9243
+            ],
+            "ypr": [
+                126.368,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9064,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3d.p3d",
+            "pos": [
+                620.4623,
+                8.3479,
+                1172.3532
+            ],
+            "ypr": [
+                86.585,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9877,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_piceaabies_2d.p3d",
+            "pos": [
+                604.9114,
+                7.4453,
+                1158.3528
+            ],
+            "ypr": [
+                46.739,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9137,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3s.p3d",
+            "pos": [
+                611.0305,
+                6.0241,
+                1166.6458
+            ],
+            "ypr": [
+                -53.709,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9005,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_2s.p3d",
+            "pos": [
+                599.9759,
+                4.127,
+                1170.1692
+            ],
+            "ypr": [
+                -152.679,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0702,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_quercusRobur_2d.p3d",
+            "pos": [
+                671.9024,
+                3.5927,
+                1143.3241
+            ],
+            "ypr": [
+                22.935,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8819,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_piceaabies_3d.p3d",
+            "pos": [
+                614.9187,
+                12.6446,
+                1141.5018
+            ],
+            "ypr": [
+                10.108,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0808,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_2s.p3d",
+            "pos": [
+                660.0408,
+                2.6202,
+                1142.8947
+            ],
+            "ypr": [
+                -88.92,
+                0.0,
+                0.0
+            ],
+            "scale": 1.006,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_quercusRobur_2d.p3d",
+            "pos": [
+                598.2912,
+                7.1018,
+                1145.4235
+            ],
+            "ypr": [
+                -45.571,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0545,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_piceaabies_2d.p3d",
+            "pos": [
+                673.4758,
+                3.9585,
+                1150.7249
+            ],
+            "ypr": [
+                170.819,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8512,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3d.p3d",
+            "pos": [
+                597.9414,
+                8.1727,
+                1154.1399
+            ],
+            "ypr": [
+                170.612,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9481,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3s.p3d",
+            "pos": [
+                625.8695,
+                4.0721,
+                1176.8316
+            ],
+            "ypr": [
+                -76.342,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9093,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_piceaabies_3d.p3d",
+            "pos": [
+                672.9733,
+                3.2152,
+                1133.234
+            ],
+            "ypr": [
+                132.904,
+                0.0,
+                0.0
+            ],
+            "scale": 0.993,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3s.p3d",
+            "pos": [
+                653.1451,
+                16.947,
+                1175.877
+            ],
+            "ypr": [
+                173.665,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9609,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3d.p3d",
+            "pos": [
+                648.5456,
+                22.5307,
+                1170.1008
+            ],
+            "ypr": [
+                102.027,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9012,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_2s.p3d",
+            "pos": [
+                592.2778,
+                6.9804,
+                1149.3608
+            ],
+            "ypr": [
+                71.556,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9839,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_quercusRobur_2d.p3d",
+            "pos": [
+                614.4102,
+                5.2326,
+                1160.6747
+            ],
+            "ypr": [
+                -154.592,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9661,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3d.p3d",
+            "pos": [
+                623.2259,
+                13.0152,
+                1141.3384
+            ],
+            "ypr": [
+                27.722,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9947,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\tree\\t_PinusSylvestris_3d.p3d",
+            "pos": [
+                644.1135,
+                8.0266,
+                1164.7636
+            ],
+            "ypr": [
+                61.577,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9961,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_sambucusNigra_1s.p3d",
+            "pos": [
+                651.5351,
+                6.8674,
+                1146.1883
+            ],
+            "ypr": [
+                108.003,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8736,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_2s.p3d",
+            "pos": [
+                641.5655,
+                12.0114,
+                1151.6596
+            ],
+            "ypr": [
+                41.952,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0846,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_2s.p3d",
+            "pos": [
+                609.8729,
+                7.7213,
+                1153.5113
+            ],
+            "ypr": [
+                17.696,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0498,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                656.2124,
+                8.5762,
+                1156.8275
+            ],
+            "ypr": [
+                37.409,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8524,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                629.3721,
+                2.5178,
+                1175.5179
+            ],
+            "ypr": [
+                145.009,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0236,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_1s.p3d",
+            "pos": [
+                593.9989,
+                5.9239,
+                1143.1067
+            ],
+            "ypr": [
+                51.542,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9913,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_1s.p3d",
+            "pos": [
+                664.9868,
+                1.774,
+                1154.2847
+            ],
+            "ypr": [
+                -0.159,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0519,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                613.9336,
+                8.1935,
+                1154.3685
+            ],
+            "ypr": [
+                -178.237,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9962,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_2s.p3d",
+            "pos": [
+                652.748,
+                21.6035,
+                1167.2191
+            ],
+            "ypr": [
+                -163.172,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0885,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_crataegusLaevigata_1s.p3d",
+            "pos": [
+                646.0756,
+                7.2107,
+                1155.0405
+            ],
+            "ypr": [
+                162.759,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0486,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_2s.p3d",
+            "pos": [
+                651.6845,
+                6.4478,
+                1158.2747
+            ],
+            "ypr": [
+                -53.656,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9252,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_1s.p3d",
+            "pos": [
+                637.9489,
+                1.7384,
+                1176.1581
+            ],
+            "ypr": [
+                73.181,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0446,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                668.7109,
+                4.2213,
+                1147.7976
+            ],
+            "ypr": [
+                -22.08,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9128,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_2s.p3d",
+            "pos": [
+                593.5925,
+                7.0333,
+                1158.6092
+            ],
+            "ypr": [
+                81.786,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8989,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_2s.p3d",
+            "pos": [
+                618.1005,
+                1.5113,
+                1137.1551
+            ],
+            "ypr": [
+                -159.128,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8984,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_crataegusLaevigata_1s.p3d",
+            "pos": [
+                679.4087,
+                4.5462,
+                1129.0839
+            ],
+            "ypr": [
+                32.314,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0159,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_crataegusLaevigata_1s.p3d",
+            "pos": [
+                633.6806,
+                2.9372,
+                1162.1073
+            ],
+            "ypr": [
+                -99.304,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8897,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_2s.p3d",
+            "pos": [
+                597.6324,
+                4.0849,
+                1141.0843
+            ],
+            "ypr": [
+                -169.966,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0881,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_sambucusNigra_1s.p3d",
+            "pos": [
+                618.4797,
+                8.0746,
+                1167.2942
+            ],
+            "ypr": [
+                23.566,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0791,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                604.2622,
+                5.0705,
+                1151.8244
+            ],
+            "ypr": [
+                133.352,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9056,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_crataegusLaevigata_1s.p3d",
+            "pos": [
+                657.7947,
+                9.9244,
+                1153.9288
+            ],
+            "ypr": [
+                -94.973,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9555,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                609.9739,
+                5.4801,
+                1160.5766
+            ],
+            "ypr": [
+                -26.665,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9376,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_1s.p3d",
+            "pos": [
+                606.8913,
+                3.4766,
+                1178.9382
+            ],
+            "ypr": [
+                147.003,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8668,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                624.5125,
+                8.9051,
+                1167.4225
+            ],
+            "ypr": [
+                -101.388,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9347,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_1s.p3d",
+            "pos": [
+                619.6714,
+                8.3194,
+                1159.7798
+            ],
+            "ypr": [
+                175.188,
+                0.0,
+                0.0
+            ],
+            "scale": 1.035,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_sambucusNigra_1s.p3d",
+            "pos": [
+                659.867,
+                14.3017,
+                1173.173
+            ],
+            "ypr": [
+                -163.677,
+                0.0,
+                0.0
+            ],
+            "scale": 0.967,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                611.0039,
+                8.4843,
+                1157.2656
+            ],
+            "ypr": [
+                -112.885,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8949,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_crataegusLaevigata_1s.p3d",
+            "pos": [
+                640.2225,
+                12.228,
+                1154.5978
+            ],
+            "ypr": [
+                68.671,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9815,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                677.9955,
+                3.4493,
+                1140.2101
+            ],
+            "ypr": [
+                -109.043,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8971,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_naked_2s.p3d",
+            "pos": [
+                601.3878,
+                3.4967,
+                1134.5139
+            ],
+            "ypr": [
+                167.585,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0562,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_1s.p3d",
+            "pos": [
+                648.9274,
+                6.6637,
+                1142.1138
+            ],
+            "ypr": [
+                -133.985,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8996,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_2s.p3d",
+            "pos": [
+                600.0657,
+                2.1593,
+                1129.6439
+            ],
+            "ypr": [
+                141.462,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8612,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_crataegusLaevigata_1s.p3d",
+            "pos": [
+                655.2825,
+                8.0525,
+                1149.91
+            ],
+            "ypr": [
+                -110.738,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0977,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\bush\\b_prunusSpinosa_1s.p3d",
+            "pos": [
+                630.4666,
+                8.4273,
+                1165.4637
+            ],
+            "ypr": [
+                93.0,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8904,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                630.965,
+                13.2851,
+                1148.6738
+            ],
+            "ypr": [
+                161.074,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8682,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                618.2449,
+                13.6872,
+                1150.9459
+            ],
+            "ypr": [
+                32.668,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8932,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                626.3276,
+                13.8344,
+                1155.4985
+            ],
+            "ypr": [
+                163.183,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0539,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                617.3932,
+                13.8193,
+                1152.9566
+            ],
+            "ypr": [
+                -6.322,
+                0.0,
+                0.0
+            ],
+            "scale": 0.9694,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                628.3652,
+                13.3412,
+                1147.1451
+            ],
+            "ypr": [
+                86.877,
+                0.0,
+                0.0
+            ],
+            "scale": 1.1251,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                615.2655,
+                13.4338,
+                1147.4096
+            ],
+            "ypr": [
+                23.803,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0004,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                625.0024,
+                13.3593,
+                1145.8905
+            ],
+            "ypr": [
+                -119.392,
+                0.0,
+                0.0
+            ],
+            "scale": 1.1835,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                616.9088,
+                13.6844,
+                1152.1478
+            ],
+            "ypr": [
+                15.403,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0999,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                623.8584,
+                13.6145,
+                1150.4212
+            ],
+            "ypr": [
+                62.035,
+                0.0,
+                0.0
+            ],
+            "scale": 1.1539,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                614.1916,
+                13.5753,
+                1148.824
+            ],
+            "ypr": [
+                -177.226,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8065,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                630.531,
+                13.2574,
+                1147.9138
+            ],
+            "ypr": [
+                -115.509,
+                0.0,
+                0.0
+            ],
+            "scale": 1.0498,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                619.6768,
+                13.5598,
+                1148.7498
+            ],
+            "ypr": [
+                -91.196,
+                0.0,
+                0.0
+            ],
+            "scale": 1.1694,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                630.7341,
+                13.2712,
+                1148.3063
+            ],
+            "ypr": [
+                160.46,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8822,
+            "enableCEPersistency": 0,
+            "customString": ""
+        },
+        {
+            "name": "DZ\\plants\\clutter\\p_urtica.p3d",
+            "pos": [
+                613.9365,
+                13.6617,
+                1149.8338
+            ],
+            "ypr": [
+                -103.791,
+                0.0,
+                0.0
+            ],
+            "scale": 0.8596,
             "enableCEPersistency": 0,
             "customString": ""
         }
