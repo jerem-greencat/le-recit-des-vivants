@@ -10,6 +10,8 @@ stop
 secret/
 # Cabanes perchées cachées : le mapping donne leurs positions, il reste hors du dépôt public
 dayzxb_missions/dayzOffline.chernarusplus/custom/cabanes_perchees.json
+# Événement privé de l'équipe : les mappings donnent les emplacements, ils restent hors du dépôt public
+dayzxb_missions/dayzOffline.chernarusplus/custom/evenement_*.json
 
 # Données extraites du jeu installé (tools/neige), à ne pas publier
 tools/neige/cache/
