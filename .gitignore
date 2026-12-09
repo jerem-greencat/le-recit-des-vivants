@@ -12,6 +12,8 @@ secret/
 dayzxb_missions/dayzOffline.chernarusplus/custom/cabanes_perchees.json
 # Événement privé de l'équipe : les mappings donnent les emplacements, ils restent hors du dépôt public
 dayzxb_missions/dayzOffline.chernarusplus/custom/evenement_*.json
+# Concours de références cachées : les mappings donnent les emplacements des références, ils restent hors du dépôt public
+dayzxb_missions/dayzOffline.chernarusplus/custom/concours_*.json
 
 # Données extraites du jeu installé (tools/neige), à ne pas publier
 tools/neige/cache/
