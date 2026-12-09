@@ -52,9 +52,13 @@ Example messages:
 	</message>
 
 	<!-- REDEMARRAGE : natif DayZ, le serveur s'arrête après le deadline et Nitrado le relance.
-	     Le moteur affiche lui-même le décompte (#tmin). Aucune tâche de restart planifiée chez Nitrado.
-	     L'horloge du moteur retarde d'environ 7,5 % sur l'heure réelle (RPT du 03/11 : 240 min moteur = 258 min réelles),
-	     d'où 220 pour un cycle réel d'environ 4 h, relance comprise. -->
+	     Le moteur affiche lui-même le décompte (#tmin).
+	     Le deadline compte depuis le démarrage du serveur, pas depuis l'heure : seul, il dérive
+	     (horloge du moteur irrégulière : 220 min moteur = 231 à 248 min réelles, 241 en moyenne relance comprise,
+	     mesuré sur restart.log du 04/11 au 09/12) et chaque restart manuel décale toute la suite.
+	     Recalage : UNE seule tâche de restart Nitrado par jour, à 04:00. Les 5 autres (08h, 12h, 16h, 20h, 00h)
+	     sont natives et tombent vers HH:05-HH:10. Ne pas baisser sous 220 : le 6e cycle natif doit finir
+	     après la tâche de 04:00 (que Nitrado lance entre 04:00 et 04:08), sinon il y a deux restarts de suite. -->
 	<message>
 		<deadline>220</deadline>
 		<shutdown>1</shutdown>
